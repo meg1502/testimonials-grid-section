@@ -18,6 +18,10 @@
     --font-barlow: "Barlow Semi Condensed", sans-serif;
 }
 
+body {
+    padding: var(--spacing-500);
+}
+
 .testimonial-claim {
     font-family: var(--font-barlow);
     font-weight: 600;
@@ -46,33 +50,90 @@
     line-height: 110%;
 }
 
+.testimonial-card {
+    border-radius: var(--spacing-100);
+    padding: var(--spacing-400);
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    box-shadow: var(--spacing-200) var(--spacing-300) var(--spacing-500) rgba(0, 0, 0, 0.25);
+}
+
+.user-info {
+    display: grid;
+    grid-template-columns: var(--spacing-400) 1fr;
+    gap: var(--spacing-100);
+    grid-template-rows: 1fr 1fr;
+}
+
+.user-avatar {
+    grid-row: 1 / span 2;
+    width: 28px;
+    height: 28px;
+    align-self: center;
+    border-radius: var(--spacing-200);
+    border-width: 2px;
+    border-style: solid;
+    border-color: var(--color-purple-300);
+}
+
+
 .testimonials-grid {
+      max-width: 960px;
       display: grid;
-      grid-template-columns: repeat(12, var(--spacing-500));
+      grid-template-columns: repeat(12, 1fr);
       gap: var(--spacing-400);
       justify-content: center;
-      grid-template-rows: 1fr, 1fr;        
+      grid-template-rows: 1fr 1fr;
+      margin-left: auto;   
+      margin-right: auto;
 }
 
 #testimonial-1 {
     grid-column: 1 / span 6;
+    background-color: var(--color-purple-500);
+    color: white;
+    background-image: url(../images/bg-pattern-quotation.svg);
+    background-position: top var(--spacing-300) right var(--spacing-300);
+    background-repeat: no-repeat;
+    background-size: 6rem 6rem;
 }
 
 #testimonial-2 {
     grid-column: 7 / span 3;
+    background-color: var(--color-grey-500);
+    color: white;
+}
+
+#testimonial-2 .user-avatar{
+    border-width: 0;
 }
 
 #testimonial-3 {
     grid-column: 1 / span 3;
+    background-color: white;
+    color: var(--color-grey-500);
+}
+
+#testimonial-3 .user-avatar{
+    border-width: 0;
 }
 
 #testimonial-4 {
     grid-column: 4 / span 6;
+    background-color: var(--color-darkblue);
+    color: var(--color-grey-200);
 }
 
 #testimonial-5 {
     grid-column: 10 / span 3;
     grid-row: 1 / span 2;
+    background-color: white;
+    color: var(--color-grey-400);
+}
+
+#testimonial-5 .user-avatar{
+    border-width: 0;
 }
 
 @media  screen and (max-width: 52rem) {
