@@ -18,30 +18,125 @@
     --font-barlow: "Barlow Semi Condensed", sans-serif;
 }
 
-.text-preset-1 {
+.testimonial-claim {
     font-family: var(--font-barlow);
     font-weight: 600;
     font-size: 1.25rem;
     line-height: 120%;
 }
 
-.text-preset-2 {
+.user-name {
     font-family: var(--font-barlow);
     font-weight: 500;
     font-size: 0.8125rem;
     line-height: 110%;
 }
 
-.text-preset-3 {
+.testimonial-details {
     font-family: var(--font-barlow);
     font-weight: 500;
     font-size: 0.8125rem;
     line-height: 140%;
 }
 
-.text-preset-4 {
+.user-title {
     font-family: var(--font-barlow);
     font-weight: 500;
     font-size: 0.6875rem;
     line-height: 110%;
+}
+
+.testimonials-grid {
+      display: grid;
+      grid-template-columns: repeat(12, var(--spacing-500));
+      gap: var(--spacing-400);
+      justify-content: center;
+      grid-template-rows: 1fr, 1fr;        
+}
+
+#testimonial-1 {
+    grid-column: 1 / span 6;
+}
+
+#testimonial-2 {
+    grid-column: 7 / span 3;
+}
+
+#testimonial-3 {
+    grid-column: 1 / span 3;
+}
+
+#testimonial-4 {
+    grid-column: 4 / span 6;
+}
+
+#testimonial-5 {
+    grid-column: 10 / span 3;
+    grid-row: 1 / span 2;
+}
+
+@media  screen and (max-width: 52rem) {
+    .testimonials-grid {
+      display: grid;
+      grid-template-columns: repeat(8, var(--spacing-500));
+      gap: var(--spacing-400);
+      justify-content: center;
+      grid-template-rows: repeat(4, 1fr);        
+    }
+
+    #testimonial-1 {
+        grid-column: 1 / span 8;
+    }
+
+    #testimonial-2 {
+        grid-column: 1 / span 4;
+    }
+
+    #testimonial-3 {
+        grid-column: 5 / span 4;
+    }
+
+    #testimonial-4 {
+        grid-column: 1 / span 8;
+    }
+
+    #testimonial-5 {
+        grid-column: 1 / span 8;
+        grid-row: auto;
+    }   
+}
+
+@media  screen and (max-width: 36rem) {
+    .testimonials-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: var(--spacing-400);
+      justify-content: center;
+      grid-template-rows: repeat(var(--spacing-500));        
+    }
+
+    #testimonial-1 {
+        grid-column: 1;
+        grid-row: auto / span 3;
+    }
+
+    #testimonial-2 {
+        grid-column: 1;
+        grid-row: auto / span 1;
+    }
+
+    #testimonial-3 {
+        grid-column: 1;
+        grid-row: auto / span 1;
+    }
+
+    #testimonial-4 {
+        grid-column: 1;
+        grid-row: auto / span 2;
+    }
+
+    #testimonial-5 {
+        grid-column: 1;
+        grid-row: auto / span 3;
+    }   
 }
