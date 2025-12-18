@@ -29,7 +29,6 @@ Users should be able to:
 
 ### Links
 
-- Solution URL: [Add solution URL here](https://your-solution-url.com)
 - Live Site URL: [https://testimonials-grid-section-eight-ecru.vercel.app/](https://testimonials-grid-section-eight-ecru.vercel.app/)
 
 ## My process
@@ -68,5 +67,5 @@ I want to continue focusing on mastering CSS Grid and Flexbox, especially combin
 
 ## Author
 
-- Website - [yalla / meg 1502](https://meg1502.github.io)
+- Website - [meg1502](https://meg1502.github.io)
 - Frontend Mentor - [@meg1502](https://www.frontendmentor.io/profile/meg1502)
