@@ -6,6 +6,7 @@ This is a solution to the [Testimonials grid section challenge on Frontend Mento
 
 - [Overview](#overview)
   - [The challenge](#the-challenge)
+  - [Screenshot](#screenshot)
   - [Links](#links)
 - [My process](#my-process)
   - [Built with](#built-with)
@@ -22,10 +23,14 @@ Users should be able to:
 
 - View the optimal layout for the site depending on their device's screen size
 
+### Screenshot
+
+![](./screenshot.png)
+
 ### Links
 
 - Solution URL: [Add solution URL here](https://your-solution-url.com)
-- Live Site URL: [Add live site URL here](https://your-live-site-url.com)
+- Live Site URL: [https://testimonials-grid-section-eight-ecru.vercel.app/](https://testimonials-grid-section-eight-ecru.vercel.app/)
 
 ## My process
 
@@ -63,5 +68,5 @@ I want to continue focusing on mastering CSS Grid and Flexbox, especially combin
 
 ## Author
 
-- Website - [Your Name](https://www.your-site.com)
-- Frontend Mentor - [@yourusername](https://www.frontendmentor.io/profile/yourusername)
+- Website - [yalla / meg 1502](https://meg1502.github.io)
+- Frontend Mentor - [@meg1502](https://www.frontendmentor.io/profile/meg1502)
